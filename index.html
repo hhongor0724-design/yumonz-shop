@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>YUMONZ — Монгол хэв маяг, орчин үеийн мэдрэмж</title>
+<meta name="description" content="Корсет хийцтэй куртка, монгол хүрэм, дээл, хослол. Grand Hill Center, 2 давхар, 202 тоот.">
+<meta name="theme-color" content="#17204a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Playfair+Display:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e8;--card:#fcfaf6;--raised:#ece4d6;--sand:#e8dcc7;--line:rgba(28,26,22,.11);--ink:#1c1a16;--sec:#5c554b;--mut:#8b8376;
+--navy:#17204a;--navy2:#212c5e;--navyl:#c9cfe6;--red:#a3262f;--red2:#7e1b23;--gold:#c2a56e;--ok:#2f6b46;
+--acc:#17204a;--acc2:#0f1636;--e:cubic-bezier(.2,.7,.2,1);
+--serif:"Playfair Display",Didot,Georgia,serif;--logo:"Bodoni Moda","Playfair Display",Didot,serif;--sans:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+.ic{flex:none;vertical-align:-3px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 32px}
+@media(max-width:640px){.wrap{padding:0 16px}}
+main>[data-v]{display:none}main>[data-v].on{display:block}
+.ser{font-family:var(--serif);font-weight:400}
+/* header */
+.ann{background:var(--navy);color:#d7dbee;font-size:13px;padding:9px 16px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap}
+.ann span{display:inline-flex;gap:8px;align-items:center}
+.ann i{width:6px;height:6px;border-radius:2px;transform:rotate(45deg);background:var(--red);display:inline-block}
+header.top{position:sticky;top:0;z-index:40;background:rgba(246,241,232,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:24px;height:70px}
+.logo{font:500 26px/1 var(--logo);letter-spacing:.16em;display:flex;align-items:center;gap:10px}
+.logo svg{color:var(--red)}
+.nav{display:flex;gap:2px;margin-left:12px}
+.nav a{padding:8px 12px;border-radius:8px;font-size:14px;font-weight:500;color:var(--sec);transition:background-color .15s var(--e),color .15s var(--e)}
+.nav a:hover{background:var(--raised);color:var(--ink)}
+.nav a.on{color:var(--ink);box-shadow:inset 0 -2px 0 var(--red);border-radius:0}
+.tr{margin-left:auto;display:flex;gap:8px;align-items:center}
+.ib{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:var(--sec);border:1px solid var(--line);background:var(--card);position:relative;transition:background-color .15s var(--e)}
+.ib:hover{background:var(--raised);color:var(--ink)}
+.szlink{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:600;color:var(--ink)}
+.szlink b{font:500 13px var(--sans);background:var(--navy);color:#fff;border-radius:6px;padding:1px 7px}
+.bagb{height:40px;border-radius:10px;background:var(--navy);color:#fff;display:flex;align-items:center;gap:8px;padding:0 14px;font-weight:600;font-size:14px;transition:background-color .15s var(--e)}
+.bagb:hover{background:var(--acc2)}
+.bagb b{background:#fff;color:var(--navy);border-radius:6px;min-width:20px;height:20px;display:grid;place-items:center;font-size:12px;font-variant-numeric:tabular-nums}
+.bagb.bump{animation:bump .35s var(--e)}
+@keyframes bump{50%{transform:scale(1.06)}}
+.menu{display:none}
+@media(max-width:1060px){.nav{display:none}.menu{display:grid}.szlink span{display:none}}
+.mnav{display:none;border-top:1px solid var(--line);padding:8px 16px 16px}
+.mnav.on{display:grid}
+.mnav a{padding:12px 4px;border-bottom:1px solid var(--line);font-weight:500}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;font-size:15px;background:var(--navy);color:#fff;border:1px solid var(--navy);transition:background-color .15s var(--e),border-color .15s var(--e),transform .1s var(--e)}
+.btn:hover{background:var(--acc2)}
+.btn:active{transform:scale(.98)}
+.btn.o{background:transparent;color:var(--ink);border-color:rgba(28,26,22,.22)}.btn.o:hover{background:var(--raised)}
+.btn.r{background:var(--red);border-color:var(--red)}.btn.r:hover{background:var(--red2)}
+.btn.l{background:#f6f1e8;color:var(--navy);border-color:#f6f1e8}.btn.l:hover{background:#fff}
+.btn.lo{background:transparent;color:#f6f1e8;border-color:rgba(246,241,232,.35)}.btn.lo:hover{background:rgba(246,241,232,.08)}
+.btn.k{background:var(--ink);border-color:var(--ink)}
+.btn.full{width:100%}
+.btn[disabled]{opacity:.45;pointer-events:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+/* hero */
+.hero{background:var(--navy);color:#f6f1e8;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56' fill='none' stroke='%23ffffff' stroke-opacity='.045' stroke-width='1'%3E%3Cpath d='M28 6l22 22-22 22L6 28z'/%3E%3Cpath d='M28 17l11 11-11 11-11-11z'/%3E%3C/svg%3E");pointer-events:none}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:56px 0 64px;position:relative}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:#c9cfe6}
+.kick svg{color:var(--red)}
+.hero h1{font:400 clamp(42px,5.4vw,76px)/1.02 var(--serif);letter-spacing:-.01em;margin:18px 0 0;max-width:12ch}
+.hero h1 em{font-style:normal;color:#e7c9a2}
+.hero p{font-size:17px;color:#c9cfe6;max-width:33rem;margin:22px 0 30px}
+.hb{display:flex;gap:12px;flex-wrap:wrap}
+.hmeta{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:32px;margin-top:40px;padding-top:24px;border-top:1px solid rgba(246,241,232,.14);font-size:13px;color:#aeb5d4}
+.hmeta b{display:block;color:#fff;font-weight:600;font-size:15px}
+.hpic{position:relative;border-radius:200px 200px 18px 18px;overflow:hidden;background:#e5e3e0;aspect-ratio:4/5;max-width:520px;justify-self:end;width:100%;box-shadow:0 0 0 10px rgba(246,241,232,.06)}
+.hpic>img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.hot{position:absolute;left:42%;top:43%;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.35)}
+.hot:after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--red)}
+.hot:before{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid #fff;animation:ping 2.2s var(--e) infinite;opacity:0}
+@keyframes ping{0%{transform:scale(.7);opacity:.8}80%,100%{transform:scale(1.8);opacity:0}}
+.hcard{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(252,250,246,.96);color:var(--ink);border-radius:14px;padding:12px;display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;font-size:13px}
+.hcard img{width:52px;height:65px;border-radius:8px;object-fit:cover}
+.hcard b{display:block;font-size:14px}
+.hcard .sws{margin-top:4px}
+.hcard .go{width:36px;height:36px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center}
+@media(max-width:900px){.hgrid{grid-template-columns:1fr;gap:32px;padding:32px 0 48px}.hpic{justify-self:center;max-width:420px}.hmeta{grid-template-columns:1fr 1fr 1fr;gap:16px}}
+/* promise strip */
+.strip{background:var(--sand)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div.p{display:flex;gap:12px;align-items:center;padding:18px 8px;font-size:14px;color:var(--sec)}
+.strip div.p+div.p{border-left:1px solid rgba(28,26,22,.1);padding-left:20px}
+.strip .ic{color:var(--red)}
+.strip b{color:var(--ink);display:block;font-weight:600}
+@media(max-width:900px){.strip .wrap{grid-template-columns:1fr 1fr}.strip div.p:nth-child(3){border-left:0;padding-left:8px}}
+/* sections */
+.blk{padding:64px 0}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.sh h2{font:400 clamp(30px,3.2vw,44px)/1.08 var(--serif)}
+.sh .kk{font-size:13px;font-weight:600;color:var(--red);display:block;margin-bottom:8px}
+.more{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--sec)}
+.more:hover{color:var(--ink)}
+.note{color:var(--mut);font-size:13px}
+/* categories */
+.cats{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px}
+.cat{position:relative;border-radius:16px;overflow:hidden;background:var(--raised);display:block}
+.cat:first-child{grid-row:1/3}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--e)}
+.cat:hover img{transform:scale(1.03)}
+.cat .lb{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;align-items:center;background:rgba(252,250,246,.95);border-radius:12px;padding:10px 12px}
+.cat .lb b{font:500 18px var(--serif);display:block}
+.cat .lb span{font-size:12px;color:var(--mut)}
+.cat .lb i{width:32px;height:32px;border-radius:8px;background:var(--navy);color:#fff;display:grid;place-items:center;font-style:normal}
+.cat:nth-child(4),.cat:nth-child(5){}
+@media(max-width:900px){.cats{grid-template-columns:1fr 1fr;grid-template-rows:auto}.cat{aspect-ratio:4/5}.cat:first-child{grid-row:auto;grid-column:1/3;aspect-ratio:16/11}}
+.cats .cat:nth-child(n+4){display:none}
+.cats2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.cats2 .cat{height:220px;background:var(--sand)}
+.cats2 .cat:nth-child(2){background:#dfe2ee}
+.cats2 .cat img{left:auto;width:46%;object-position:50% 30%}
+.cats2 .cat .lb{right:auto;top:14px;width:calc(54% - 28px);background:transparent;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:10px 6px}
+.cats2 .cat .lb b{font-size:28px}
+/* color showcase */
+.cshow{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.cshow .stage{position:relative;aspect-ratio:1/1;background:var(--tint,#eee);transition:background-color .5s var(--e)}
+.cshow .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s var(--e)}
+.cshow .tx{padding:48px;display:flex;flex-direction:column;justify-content:center}
+.cshow h2{font:400 clamp(32px,3.4vw,48px)/1.06 var(--serif)}
+.cshow p{color:var(--sec);margin:16px 0 28px;max-width:30rem}
+.bigsw{display:flex;gap:14px;flex-wrap:wrap}
+.bigsw button{display:grid;justify-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--sec)}
+.bigsw i{width:52px;height:52px;border-radius:50%;border:1px solid rgba(0,0,0,.15);box-shadow:inset 0 0 0 4px var(--card);transition:box-shadow .2s var(--e)}
+.bigsw button.on{color:var(--ink)}
+.bigsw button.on i{box-shadow:inset 0 0 0 4px var(--card),0 0 0 2px var(--ink)}
+.cshow .nm{display:flex;justify-content:space-between;align-items:baseline;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.cshow .nm b{font:500 20px var(--serif)}
+.cshow .nm span{font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:900px){.cshow{grid-template-columns:1fr}.cshow .tx{padding:28px 20px}}
+/* size band */
+.szband{background:var(--red2);color:#f6ece6;border-radius:24px;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.szband h2{font:400 clamp(32px,3.4vw,48px)/1.06 var(--serif)}
+.szband p{color:#e8cfc9;margin:16px 0 24px;max-width:32rem}
+.szband .steps{display:grid;gap:10px;margin-bottom:28px}
+.szband .steps div{display:flex;gap:12px;align-items:center;font-size:15px}
+.szband .steps b{width:28px;height:28px;border-radius:8px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-size:13px;font-variant-numeric:tabular-nums}
+.szdemo{background:#fcfaf6;color:var(--ink);border-radius:18px;padding:20px;display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
+.szdemo .res{display:grid;gap:8px}
+.szdemo .res div{display:flex;justify-content:space-between;font-size:14px;color:var(--sec);border-bottom:1px solid var(--line);padding-bottom:6px}
+.szdemo .res b{color:var(--ink)}
+.szdemo .big{font:400 54px/1 var(--serif);color:var(--red)}
+@media(max-width:900px){.szband{grid-template-columns:1fr;padding:28px 20px}}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:36px 20px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:28px 12px}}
+.pc{display:block;position:relative}
+.pc .im{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--raised)}
+.pc .im img{width:100%;height:100%;object-fit:cover;transition:opacity .3s var(--e)}
+.pc .im .alt{position:absolute;inset:0;opacity:0}
+.pc:hover .im .alt{opacity:1}
+.tag{position:absolute;left:10px;top:10px;background:var(--card);border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600;color:var(--sec)}
+.tag.n{background:var(--red);color:#fff}
+.tag.x{color:var(--red)}
+.pc .fit{position:absolute;right:10px;top:10px;background:var(--navy);color:#fff;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
+.pc .nm{margin-top:12px;font-weight:500;font-size:15px}
+.pc .pr{font-weight:600;font-variant-numeric:tabular-nums;margin-top:2px}
+.sws{display:flex;gap:6px;margin-top:8px;align-items:center}
+.sw{width:18px;height:18px;border-radius:50%;border:1px solid rgba(0,0,0,.16);box-shadow:inset 0 0 0 2px var(--bg);padding:0;transition:box-shadow .15s var(--e)}
+button.sw:hover,button.sw.on{box-shadow:inset 0 0 0 2px var(--bg),0 0 0 1.5px var(--ink)}
+.sws small{color:var(--mut);font-size:12px;margin-left:2px}
+/* shop */
+.shophd{background:var(--navy);color:#f6f1e8;padding:40px 0 32px}
+.shophd h1{font:400 clamp(34px,4vw,52px)/1 var(--serif)}
+.shophd p{color:#aeb5d4;margin-top:10px}
+.shopbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:24px 0}
+.chip{height:38px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:500;color:var(--sec);display:inline-flex;align-items:center;gap:6px;transition:background-color .15s var(--e)}
+.chip:hover{background:var(--raised)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.sz{border-style:dashed}.chip.sz.on{border-style:solid}
+.shopbar select{height:38px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 10px;margin-left:auto}
+/* product */
+.pd{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;padding:32px 0 64px}
+@media(max-width:900px){.pd{grid-template-columns:1fr;gap:24px;padding-top:16px}}
+.gal{display:grid;grid-template-columns:80px 1fr;gap:12px;align-self:start;position:sticky;top:90px}
+@media(max-width:900px){.gal{grid-template-columns:1fr;position:static}}
+.ths{display:grid;gap:8px;align-content:start}
+@media(max-width:900px){.ths{grid-auto-flow:column;grid-auto-columns:64px;order:2;overflow-x:auto}}
+.th{border-radius:10px;overflow:hidden;border:1px solid transparent;background:var(--raised);position:relative}
+.th img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.th.on{border-color:var(--ink)}
+.th small{display:block;font-size:11px;text-align:center;padding:2px 0;color:var(--sec);background:var(--card)}
+.main{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--tint,var(--raised));cursor:zoom-in;transition:background-color .4s var(--e)}
+.main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s var(--e),opacity .3s var(--e)}
+.main.z img{transform:scale(1.9)}
+.main .vl{position:absolute;left:12px;bottom:12px;background:rgba(252,250,246,.94);border-radius:8px;padding:4px 10px;font-size:13px;font-weight:600}
+.main .zh{position:absolute;right:12px;bottom:12px;background:rgba(252,250,246,.94);border-radius:8px;padding:4px 10px;font-size:12px;color:var(--sec)}
+.pi .cr{font-size:13px;color:var(--mut)}
+.pi h1{font:400 clamp(32px,3.4vw,46px)/1.06 var(--serif);margin:8px 0 12px}
+.pi .pr{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.pi .ds{color:var(--sec);margin:18px 0 4px;max-width:36rem}
+.sect{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.ol{font-weight:600;font-size:14px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:baseline}
+.ol span{font-weight:500;color:var(--mut)}
+.ol em{font-style:normal;color:var(--ink)}
+.cs{display:flex;gap:10px;flex-wrap:wrap}
+.cb{display:grid;justify-items:center;gap:6px;width:78px;font-size:12px;font-weight:600;color:var(--sec)}
+.cb .ct{width:78px;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:var(--raised);border:1px solid var(--line);position:relative}
+.cb .ct img{width:100%;height:100%;object-fit:cover}
+.cb .ct i{position:absolute;right:5px;bottom:5px;width:14px;height:14px;border-radius:50%;border:1.5px solid #fff}
+.cb.on{color:var(--ink)}
+.cb.on .ct{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.ss{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:380px}
+.sb{height:50px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:600;position:relative;transition:background-color .15s var(--e)}
+.sb:hover{background:var(--raised)}
+.sb.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.sb .rec{position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:10px;padding:1px 6px;border-radius:6px;font-weight:600;white-space:nowrap}
+.szcta{margin-top:14px;display:flex;align-items:center;gap:12px;background:var(--card);border:1px dashed rgba(28,26,22,.22);border-radius:12px;padding:12px 14px;width:100%;text-align:left;transition:background-color .15s var(--e)}
+.szcta:hover{background:var(--raised)}
+.szcta .ic2{width:36px;height:36px;border-radius:10px;background:var(--red);color:#fff;display:grid;place-items:center;flex:none}
+.szcta b{display:block;font-size:14px;color:var(--ink)}.szcta>span:last-child>span{font-size:13px;color:var(--mut)}
+.szcta.set{border-style:solid;border-color:var(--navy)}
+.szcta.set .ic2{background:var(--navy)}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;height:52px;background:var(--card)}
+.qty button{width:44px;height:100%;font-size:18px;color:var(--sec)}
+.qty b{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
+.buy{display:flex;gap:10px;margin-top:24px}
+.buy .btn{flex:1;min-height:52px}
+.perks{display:grid;gap:12px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--sec)}
+.perks div{display:flex;gap:10px}.perks .ic{color:var(--red);margin-top:2px}
+.perks b{color:var(--ink);font-weight:600}
+/* size finder */
+.szbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.szwrap{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:start}
+@media(max-width:560px){.szwrap{grid-template-columns:96px 1fr;gap:14px}}
+.body svg{width:100%;height:auto;display:block}
+.body .ln{stroke:var(--mut);stroke-width:1.5;transition:stroke .2s var(--e)}
+.body .ln.on{stroke:var(--red);stroke-width:2.2}
+.body .tx{font:600 11px var(--sans);fill:var(--mut)}
+.body .tx.on{fill:var(--red)}
+.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.fg{grid-template-columns:1fr}}
+.fld{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--sec)}
+.fld input,.fld select,.fld textarea{height:50px;border:1px solid rgba(28,26,22,.16);border-radius:10px;background:#fff;padding:0 12px;font-size:16px;font-weight:500;color:var(--ink);width:100%}
+.fld textarea{height:auto;min-height:80px;padding:10px 12px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(23,32,74,.14)}
+.fld.err input,.fld.err select,.fld.err textarea{border-color:var(--red)}
+.fld.err:after{content:attr(data-e);color:var(--red);font-size:12px;font-weight:500}
+.ut{position:relative}.ut input{padding-right:40px}.ut em{position:absolute;right:12px;bottom:15px;font-style:normal;font-size:13px;color:var(--mut)}
+.ol2{font-weight:600;font-size:13px;color:var(--sec);margin:16px 0 8px}
+.seg{display:flex;border:1px solid rgba(28,26,22,.16);border-radius:10px;overflow:hidden;background:#fff;height:48px}
+.seg button{flex:1;font-size:14px;font-weight:600;color:var(--sec);border-left:1px solid var(--line)}
+.seg button:first-child{border-left:0}
+.seg button.on{background:var(--navy);color:#fff}
+.szr{margin-top:20px;display:none;background:var(--bg);border-radius:14px;padding:18px}
+.szr.on{display:block;animation:rise .3s var(--e)}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}}
+.szbig{display:flex;align-items:center;gap:16px}
+.szbig b{font:400 60px/1 var(--serif);color:var(--red);min-width:64px}
+.szbig div{font-size:14px;color:var(--sec)}
+.szbig div strong{display:block;color:var(--ink);font-size:16px}
+.szbars{display:grid;gap:8px;margin-top:16px}
+.bar{display:grid;grid-template-columns:120px 1fr 44px;gap:10px;align-items:center;font-size:13px;color:var(--sec)}
+.bar i{display:block;height:6px;border-radius:3px;background:var(--raised);position:relative;overflow:hidden}
+.bar i:after{content:"";position:absolute;inset:0;width:var(--w);background:var(--navy);border-radius:3px}
+.bar b{color:var(--ink);text-align:right}
+.szt{width:100%;border-collapse:collapse;font-size:14px;margin-top:24px;font-variant-numeric:tabular-nums}
+.szt th,.szt td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+.szt th{font-size:12px;color:var(--mut);font-weight:600}
+.szt tr.hit td{background:rgba(163,38,47,.07);font-weight:600}
+.szt tr.hit td:first-child{color:var(--red)}
+/* drawer */
+.ov{position:fixed;inset:0;background:rgba(28,26,22,.4);z-index:60;opacity:0;pointer-events:none;transition:opacity .2s var(--e)}
+.ov.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:61;transform:translateX(100%);transition:transform .28s var(--e);display:flex;flex-direction:column}
+.dr.on{transform:none}
+.drh{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid var(--line)}
+.drh h3{font:400 24px var(--serif)}
+.drb{flex:1;overflow:auto;padding:8px 24px}
+.ci2{display:grid;grid-template-columns:72px 1fr auto;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.ci2 img{width:72px;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.ci2 b{font-weight:600;font-size:14px;display:block}
+.ci2 small{color:var(--mut);font-size:13px}
+.ci2 .q{display:flex;align-items:center;gap:8px;margin-top:8px}
+.ci2 .q button{width:28px;height:28px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.ci2 .rm{font-size:12px;color:var(--mut);text-decoration:underline}
+.drf{padding:20px 24px;border-top:1px solid var(--line);display:grid;gap:12px}
+.row{display:flex;justify-content:space-between;font-size:14px;color:var(--sec);gap:12px}
+.row b{color:var(--ink);font-variant-numeric:tabular-nums}
+.row.t{font-size:17px;color:var(--ink);font-weight:600}
+.prog{height:6px;border-radius:3px;background:var(--raised);overflow:hidden}.prog i{display:block;height:100%;background:var(--red);border-radius:3px}
+.empty{padding:48px 0;text-align:center;color:var(--mut)}
+/* checkout */
+.costeps{display:flex;gap:8px;align-items:center;padding:28px 0 0;font-size:13px;color:var(--mut);font-weight:600}
+.costeps span{display:flex;align-items:center;gap:8px}
+.costeps b{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:12px}
+.costeps .on{color:var(--ink)}.costeps .on b{background:var(--navy);color:#fff;border-color:var(--navy)}
+.costeps i{width:32px;height:1px;background:var(--line)}
+.co{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding:20px 0 64px;align-items:start}
+@media(max-width:900px){.co{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.box h3{font:400 24px var(--serif);margin-bottom:16px}
+.stack{display:grid;gap:14px}
+.opts{display:grid;gap:8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff;cursor:pointer;transition:border-color .15s var(--e)}
+.opt input{margin-top:4px;accent-color:var(--navy)}
+.opt b{display:block;font-weight:600;font-size:14px}
+.opt span{font-size:13px;color:var(--mut)}
+.opt:has(input:checked){border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);background:#fbfbfe}
+.sum{position:sticky;top:90px}
+.sum .ci2{grid-template-columns:56px 1fr auto}.sum .ci2 img{width:56px}
+.secure{display:flex;gap:8px;align-items:center;justify-content:center;font-size:12px;color:var(--mut);margin-top:10px}
+.done{max-width:560px;margin:0 auto;padding:64px 0;text-align:center}
+.done .ok{width:72px;height:72px;border-radius:50%;background:rgba(47,107,70,.1);color:var(--ok);display:grid;place-items:center;margin:0 auto 20px}
+.done h1{font:400 38px var(--serif);margin-bottom:12px}
+.done p{color:var(--sec)}
+.done .box{margin:24px 0;text-align:left}
+.track{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
+.track div{font-size:12px;color:var(--mut);display:grid;gap:6px}
+.track div:before{content:"";height:4px;border-radius:2px;background:var(--raised)}
+.track div.on{color:var(--ink);font-weight:600}.track div.on:before{background:var(--navy)}
+/* footer */
+footer{background:var(--navy);color:#aeb5d4;margin-top:40px;padding:56px 0 32px;font-size:14px}
+.fg2{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+@media(max-width:800px){.fg2{grid-template-columns:1fr 1fr}}
+footer .logo{color:#fff}
+footer h4{color:#f6f1e8;font-weight:600;font-size:14px;margin-bottom:12px}
+footer a{display:block;padding:3px 0}footer a:hover{color:#fff}
+.fb{border-top:1px solid rgba(246,241,232,.14);margin-top:32px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+/* toast */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:10px;font-size:14px;font-weight:500;opacity:0;pointer-events:none;z-index:90;transition:opacity .2s var(--e),transform .2s var(--e)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* ===== admin (phone-first) ===== */
+.adm{max-width:520px;margin:0 auto;padding:16px 16px 96px}
+.ahd{display:flex;align-items:center;justify-content:space-between;padding:8px 0 16px}
+.ahd .logo{font-size:20px}
+.ahd small{display:block;font:500 12px var(--sans);letter-spacing:0;color:var(--mut);margin-top:4px}
+.astats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.astats div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.astats div:first-child{background:var(--navy);color:#fff;border-color:var(--navy)}
+.astats div:first-child span{color:#aeb5d4}
+.astats span{font-size:12px;color:var(--mut);display:block}
+.astats b{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.atabs{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto}
+.atabs .chip{white-space:nowrap;height:34px;font-size:13px}
+.atabs .chip i{font-style:normal;background:var(--red);color:#fff;border-radius:6px;padding:0 6px;margin-left:2px;font-size:11px}
+.oc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px;transition:border-color .2s var(--e),box-shadow .2s var(--e)}
+.oc.new{border-color:var(--red);box-shadow:0 0 0 3px rgba(163,38,47,.12)}
+.oc .t1{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.oc .t1 b{font-size:15px}
+.st{font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--raised);color:var(--sec)}
+.st.s0{background:rgba(163,38,47,.1);color:var(--red)}
+.st.s1{background:rgba(23,32,74,.1);color:var(--navy)}
+.st.s2{background:rgba(180,120,20,.12);color:#8a5a0c}
+.st.s3{background:rgba(47,107,70,.12);color:var(--ok)}
+.st.s4{background:var(--raised);color:var(--mut)}
+.oc .m{font-size:13px;color:var(--mut);margin-top:4px}
+.oits{display:grid;gap:8px;margin:12px 0;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.oit{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;font-size:13px}
+.oit img{width:44px;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.oit b{font-weight:600;display:block;font-size:14px}
+.oc .who{display:grid;gap:4px;font-size:14px}
+.oc .who a{color:var(--navy);font-weight:600}
+.oc .tot{display:flex;justify-content:space-between;font-weight:600;margin-top:10px;font-variant-numeric:tabular-nums}
+.oacts{display:flex;gap:8px;margin-top:14px}
+.oacts .btn{flex:1;min-height:44px;font-size:14px;padding:0 12px}
+.oacts .btn.x{flex:0 0 auto;background:transparent;color:var(--mut);border-color:var(--line)}
+.ap{display:grid;grid-template-columns:56px 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px;align-items:center}
+.ap img{width:56px;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.ap .r{display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap}
+.ap input[type=number]{width:120px;height:36px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:#fff;font-variant-numeric:tabular-nums}
+.ap label{font-size:13px;color:var(--sec);display:flex;gap:6px;align-items:center}
+.push{position:fixed;left:50%;top:12px;transform:translate(-50%,-140%);width:min(480px,calc(100% - 24px));background:rgba(252,250,246,.98);border:1px solid var(--line);border-radius:16px;padding:12px 14px;z-index:95;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;box-shadow:0 10px 30px rgba(28,26,22,.14);transition:transform .35s var(--e);cursor:pointer}
+.push.on{transform:translate(-50%,0)}
+.push .pi2{width:40px;height:40px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font:500 16px var(--logo)}
+.push b{font-size:14px;display:block}
+.push span{font-size:13px;color:var(--sec)}
+.push small{font-size:11px;color:var(--mut);float:right}
+.login{max-width:380px;margin:64px auto}
+body.admin header.top,body.admin .ann,body.admin footer{display:none}
+.anav{position:fixed;left:0;right:0;bottom:0;background:rgba(252,250,246,.97);border-top:1px solid var(--line);display:none;z-index:50;padding-bottom:env(safe-area-inset-bottom)}
+body.admin .anav{display:flex}
+.anav button{flex:1;height:60px;display:grid;place-items:center;font-size:11px;font-weight:600;color:var(--mut);padding-top:6px}
+.anav button.on{color:var(--navy)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="ann" id="ann"><span><i></i>150,000₮-өөс дээш хүргэлт үнэгүй</span><span><i></i>Өндөр, жингээрээ размераа олно</span><span><i></i>Grand Hill Center, 2 давхар, 202 тоот</span></div>
+<header class="top"><div class="wrap hd">
+ <button class="ib menu" id="mBtn" aria-label="Цэс"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ <a class="logo" href="#/"><svg width="16" height="16" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M16 3l13 13-13 13L3 16z"/><path d="M16 10l6 6-6 6-6-6z"/></svg>YUMONZ</a>
+ <nav class="nav" id="nav"></nav>
+ <div class="tr">
+  <a class="szlink" href="#/size" id="szLink"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2"/></svg><span>Миний размер</span><b id="mySz" hidden></b></a>
+  <button class="bagb" id="bagBtn" aria-label="Сагс"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Сагс <b id="cc">0</b></button>
+ </div>
+</div><nav class="mnav" id="mnav"></nav></header>
+
+<main>
+<!-- HOME -->
+<div data-v="home">
+ <section class="hero"><div class="wrap hgrid">
+  <div>
+   <span class="kick"><svg width="14" height="14" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"><path d="M16 3l13 13-13 13L3 16z"/></svg>Өвлийн цуглуулга 2026</span>
+   <h1>Монгол хээ, <em>бэлхүүс</em> тодотгосон хийц</h1>
+   <p>Корсет хийцтэй куртка, хүрэм, дээл. Өнгөө сонгоод, өндөр, жингээ оруулахад танд таарах размерыг шууд хэлж өгнө.</p>
+   <div class="hb"><a class="btn l" href="#/shop">Цуглуулга үзэх</a><a class="btn lo" href="#/size">Размераа олох</a></div>
+   <div class="hmeta"><div><b>11 загвар</b>27 өнгөний сонголт</div><div><b>24–48 цаг</b>Хот дотор хүргэлт</div><div><b>9100 5856</b>Захиалга, зөвлөгөө</div></div>
+  </div>
+  <figure class="hpic"><img src="img/hero.jpg" alt="YUMONZ хатгамалтай корсет куртка өмссөн загвар өмсөгч" fetchpriority="high"><a class="hot" href="#/p/em" aria-label="Хатгамалтай корсет куртка"></a>
+   <a class="hcard" href="#/p/em"><img src="img/em_red.jpg" alt=""><span><b>Хатгамалтай корсет куртка</b><span id="heroPr"></span><span class="sws"><i class="sw" style="background:#7a1c22"></i><i class="sw" style="background:#141414"></i></span></span><span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></figure>
+ </div></section>
+ <div class="strip"><div class="wrap">
+  <div class="p"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2"/></svg><span><b>Размер тооцоолуур</b>Өндөр, жин, бэлхүүсээр</span></div>
+  <div class="p"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 2a10 10 0 0 0 0 20c1 0 2-.8 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H17a5 5 0 0 0 5-5C22 6 17.5 2 12 2"/></svg><span><b>Өнгө бүрийн зураг</b>Урд, ар талаас нь харна</span></div>
+  <div class="p"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><span><b>Хүргэлт 24–48 цаг</b>150,000₮-өөс дээш үнэгүй</span></div>
+  <div class="p"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h14l-4-4M20 15H6l4 4"/></svg><span><b>Размер солих</b>3 хоногийн дотор</span></div>
+ </div></div>
+ <section class="blk"><div class="wrap">
+  <div class="sh"><div><span class="kk">Ангилал</span><h2>Юу хайж байна вэ?</h2></div><a class="more" href="#/shop">Бүх бараа<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="cats" id="cats"></div><div class="cats2" id="cats2"></div>
+ </div></section>
+ <section class="blk" style="padding-top:0"><div class="wrap"><div class="cshow" id="cshow"></div></div></section>
+ <section class="blk" style="padding-top:0"><div class="wrap">
+  <div class="sh"><div><span class="kk">Шинэ</span><h2>Энэ сарын загварууд</h2></div><a class="more" href="#/shop">Бүгдийг үзэх<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="grid" id="newGrid"></div>
+ </div></section>
+ <section class="blk" style="padding-top:0"><div class="wrap"><div class="szband">
+  <div><h2>Размераа таах хэрэггүй</h2><p>YUMONZ-ийн загварууд корсет хийцтэй. Тиймээс бэлхүүс, жин, өндрөөр тань ангилал бүрд яг таарах размерыг тооцож, бараа бүр дээр тэмдэглэнэ.</p>
+   <div class="steps"><div><b>1</b>Өндөр, жин, бэлхүүсээ оруулна</div><div><b>2</b>Бариу эсвэл сул өмсөхөө сонгоно</div><div><b>3</b>Бараа бүр дээр «Танд» гэсэн размер гарна</div></div>
+   <a class="btn l" href="#/size">Размераа олох</a></div>
+  <div class="szdemo"><div class="body" id="bodyDemo"></div><div class="res"><span class="note">163 см · 55 кг · бэлхүүс 66 см</span><span class="big">M</span><div><span>Куртка</span><b>M</b></div><div><span>Монгол хүрэм</span><b>S</b></div><div><span>Дээл</span><b>M</b></div></div></div>
+ </div></div></section>
+ <section class="blk" style="padding-top:0"><div class="wrap">
+  <div class="sh"><div><span class="kk">Уламжлал</span><h2>Монгол хүрэм, дээл</h2></div><a class="more" href="#/shop/hurem">Бүгдийг үзэх<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="grid" id="mnGrid"></div>
+ </div></section>
+</div>
+
+<!-- SHOP -->
+<div data-v="shop">
+ <div class="shophd"><div class="wrap"><h1 id="shopT">Бүх бараа</h1><p id="shopN"></p></div></div>
+ <div class="wrap" style="padding-bottom:56px"><div class="shopbar" id="shopbar"></div><div class="grid" id="shopGrid"></div></div>
+</div>
+
+<!-- PRODUCT -->
+<div data-v="product"><div class="wrap"><div class="pd" id="pd"></div>
+ <section class="blk" style="padding-top:0"><div class="sh"><h2>Хамт өмсөхөд</h2></div><div class="grid" id="relGrid"></div></section>
+</div></div>
+
+<!-- SIZE -->
+<div data-v="size"><div class="wrap" style="max-width:860px;padding-top:40px;padding-bottom:64px">
+ <div class="sh" style="display:block"><span class="kk">Размер олох</span><h2>Танд аль размер таарах вэ?</h2><p class="note" style="font-size:15px;margin-top:8px">YUMONZ-ийн загварууд корсет хийцтэй тул бэлхүүсийн тойрог хамгийн чухал. Метр байхгүй бол өндөр, жингээр тооцно.</p></div>
+ <div class="szbox" id="szPage"></div>
+</div></div>
+
+<!-- CHECKOUT -->
+<div data-v="checkout"><div class="wrap">
+ <div class="costeps"><span class="on"><b>1</b>Сагс</span><i></i><span class="on"><b>2</b>Мэдээлэл</span><i></i><span><b>3</b>Баталгаажуулалт</span></div>
+ <div class="co">
+ <form class="box" id="coF" novalidate>
+  <h3>Хаана хүргэх вэ?</h3>
+  <div class="stack">
+   <div class="fg" style="grid-template-columns:1fr 1fr"><div class="fld" id="f-name" data-e="Нэрээ оруулна уу"><label for="cName">Нэр</label><input id="cName" autocomplete="name" placeholder="Сарнай"></div><div class="fld" id="f-phone" data-e="8 оронтой дугаар"><label for="cPhone">Утас</label><input id="cPhone" inputmode="numeric" maxlength="8" autocomplete="tel" placeholder="99112233"></div></div>
+   <div><div class="ol" style="margin:4px 0 10px">Хүлээн авах</div><div class="opts two">
+    <label class="opt"><input type="radio" name="ship" value="del" checked><div><b>Хүргэлтээр</b><span>24–48 цаг · 7,000₮</span></div></label>
+    <label class="opt"><input type="radio" name="ship" value="pick"><div><b>Дэлгүүрээс авах</b><span>Grand Hill, 202 тоот</span></div></label>
+   </div></div>
+   <div id="delBox" class="stack"><div class="fld" id="f-dist" data-e="Дүүргээ сонгоно уу"><label for="cDist">Дүүрэг</label><select id="cDist"><option value="">Сонгох</option><option>Сүхбаатар</option><option>Чингэлтэй</option><option>Баянгол</option><option>Баянзүрх</option><option>Хан-Уул</option><option>Сонгинохайрхан</option></select></div>
+   <div class="fld" id="f-addr" data-e="Хаягаа дэлгэрэнгүй бичнэ үү"><label for="cAddr">Хаяг</label><textarea id="cAddr" placeholder="Хороо, байр, орц, давхар, тоот"></textarea></div></div>
+   <div><div class="ol" style="margin:4px 0 10px">Төлбөр</div><div class="opts">
+    <label class="opt"><input type="radio" name="pay" value="bank" checked><div><b>Дансаар шилжүүлэх</b><span>Захиалга баталгаажмагц данс илгээнэ</span></div></label>
+    <label class="opt"><input type="radio" name="pay" value="qpay"><div><b>QPay</b><span>Баталгаажуулах үед QPay нэхэмжлэх ирнэ</span></div></label>
+    <label class="opt"><input type="radio" name="pay" value="cod"><div><b>Хүлээн авахдаа</b><span>Бэлнээр эсвэл картаар</span></div></label>
+   </div></div>
+   <div class="fld"><label for="cNote">Нэмэлт тайлбар</label><textarea id="cNote" placeholder="Жишээ нь: 18 цагаас хойш хүргэх"></textarea></div>
+  </div>
+ </form>
+ <aside class="box sum"><h3>Таны захиалга</h3><div id="coItems"></div><div class="stack" style="margin-top:16px" id="coTot"></div><button class="btn r full" id="placeBtn" style="margin-top:16px;min-height:54px" type="button">Захиалга өгөх</button><p class="secure"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Төлбөрийг захиалга баталгаажсаны дараа хийнэ</p></aside>
+</div></div></div>
+
+<!-- DONE -->
+<div data-v="done"><div class="wrap"><div class="done" id="doneBox"></div></div></div>
+
+<!-- ADMIN -->
+<div data-v="admin"><div class="adm" id="adm"></div></div>
+</main>
+
+<footer><div class="wrap">
+ <div class="fg2">
+  <div><div class="logo"><svg width="16" height="16" viewBox="0 0 32 32" fill="none" stroke="#a3262f" stroke-width="2.4" stroke-linejoin="round"><path d="M16 3l13 13-13 13L3 16z"/><path d="M16 10l6 6-6 6-6-6z"/></svg>YUMONZ</div><p style="margin-top:12px;max-width:28ch">Монгол хэв маяг, орчин үеийн мэдрэмж.</p></div>
+  <div><h4>Ангилал</h4><div id="fCats"></div></div>
+  <div><h4>Тусламж</h4><a href="#/size">Размер олох</a><a href="#/shop">Бүх бараа</a><a href="#/admin">Дэлгүүрийн удирдлага</a></div>
+  <div><h4>Дэлгүүр</h4><p>Модны 2, Grand Hill Center<br>2 давхар, 202 тоот</p><a href="tel:91005856" style="margin-top:8px;color:#fff;font-weight:600">9100 5856</a><a href="https://www.instagram.com/yumonz_/" target="_blank" rel="noopener">Instagram</a></div>
+ </div>
+ <div class="fb"><span>© 2026 YUMONZ</span><span>Үнэ, үлдэгдэл жишээ — демо хувилбар</span></div>
+</div></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr" aria-label="Сагс"><div class="drh"><h3>Сагс</h3><button class="ib" id="drX" aria-label="Хаах"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="drb" id="drB"></div><div class="drf" id="drF"></div></aside>
+<div class="toast" id="toast"></div>
+<div class="push" id="push"><div class="pi2">Y</div><div><small id="pushT">одоо</small><b id="pushH">Шинэ захиалга</b><span id="pushB"></span></div></div>
+<nav class="anav" id="anav"></nav>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const T=n=>Math.round(n).toLocaleString("en-US")+"₮";
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+const I={
+ arrow:'<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+ truck:'<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>',
+ store:'<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></svg>',
+ swap:'<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h14l-4-4M20 15H6l4 4"/></svg>',
+ ruler:'<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2"/></svg>',
+ check:'<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>',
+ list:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>',
+ box:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>',
+ home:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>',
+ phone:'<svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>'
+};
+/* ---------- catalog ---------- */
+const CATS=[
+ {id:"long",n:"Урт куртка",t:"Корсеттэй, ширмэл",img:"lc_black"},
+ {id:"short",n:"Богино куртка",t:"Бомбер, ширмэл",img:"bm_red"},
+ {id:"hurem",n:"Монгол хүрэм",t:"Хээтэй, ширмэл",img:"hu_navy"},
+ {id:"deel",n:"Дээл",t:"Корсеттэй, оффис",img:"dl_blue"},
+ {id:"suit",n:"Хослол",t:"Корсеттэй худи, өмд",img:"su_grey"}
+];
+const SZ=["S","M","L","XL"];
+const V=(a,...l)=>a.map((x,i)=>[x,l[i]||"Урд тал"]);
+const P0=[
+ {id:"lc",c:"long",n:"Корсеттэй урт куртка",p:389000,nw:1,fit:"coat",d:"Корсет хийцтэй урт ширмэл куртка. Ардаа үдээстэй тул бэлхүүсээ тохируулна. Малгайтай, өвдөг доош урттай, хүйтэнд дулаан, хөнгөхөн.",
+  col:[["Хар","#161616",V(["lc_black","lc_black_b","lc_black_2"],"Урд тал","Ар тал","Хоёр тал")],["Гялгар хар","#2b2b30",V(["lc_gloss","lc_gloss_b","lc_gloss_2"],"Урд тал","Ар тал","Хоёр тал")],["Саарал","#4a4e57",V(["lc_grey","lc_grey_b","lc_grey_2"],"Урд тал","Ар тал","Хоёр тал")]]},
+ {id:"em",c:"short",n:"Хатгамалтай корсет куртка",p:289000,nw:1,fit:"jacket",d:"Өлзий хээний хатгамалтай, урдаа цахилгаантай богино куртка. Ардаа үдээсээр галбираа тааруулна. Ханцуйндаа монгол бичгийн хатгамалтай.",
+  col:[["Улаан хатгамал","#7a1c22",V(["em_red","em_red_b","em_red_s","em_red_o"],"Урд тал","Ар тал","Хажуу","Задгай")],["Хар","#141414",V(["em_black","em_black_b","em_black_s","em_black_o"],"Урд тал","Ар тал","Хажуу","Задгай")]]},
+ {id:"bm",c:"short",n:"Корсет бомбер",p:229000,nw:1,fit:"jacket",d:"Сэрүүн өдрүүдэд өмсөх хөнгөн бомбер. Бэлхүүсийг корсет хийцээр тодотгоно, ардаа үдээстэй. Ханцуй нь хуниастай.",
+  col:[["Хар","#151515",V(["bm_black","bm_black_3","bm_black_b"],"Урд тал","Хажуугаас","Ар тал")],["Улаан","#b3141c",V(["bm_red","bm_red_b"],"Урд тал","Ар тал")],["Хар хөх","#1e2a6b",V(["bm_navy","bm_navy_3","bm_navy_b"],"Урд тал","Хажуугаас","Ар тал")],["Камуфляж","#5d5a3c",V(["bm_camo"])]]},
+ {id:"sc",c:"short",n:"Малгайтай ширмэл куртка",p:259000,fit:"jacket",d:"Ромбо ширмэлтэй, малгайтай богино куртка. Бэлхүүсээрээ корсет хийцтэй тул бүдүүн харагдуулахгүй.",
+  col:[["Саарал","#3d3f44",V(["sc_grey"])],["Хар","#151515",V(["sc_black"])]]},
+ {id:"hu",c:"hurem",n:"Ширмэл монгол хүрэм",p:249000,nw:1,fit:"hurem",d:"Монгол хээтэй торгон даавуу, зузаан ширмэл доторлогоотой хүрэм. Энгэр, ханцуйндаа торгон эмжээртэй. Жийнс, монгол гуталтай хослуулахад гоё.",
+  col:[["Хар хөх","#1d2650",V(["hu_navy"])],["Хар","#141414",V(["hu_black"])],["Бор","#7a4a22",V(["hu_brown"])],["Бордо","#6b1a24",V(["hu_bordo"])]]},
+ {id:"hx",c:"hurem",n:"Хээтэй хүрэм",p:279000,fit:"hurem",d:"Уламжлалт хээтэй, хар эмжээртэй oversize хүрэм. Үслэг захтай эсвэл энгийн захтай сонголттой.",
+  col:[["Үслэг захтай","#3b2a1d",V(["hx_fur"])],["Энгийн зах","#4a3422",V(["hx_plain"])]]},
+ {id:"dl",c:"deel",n:"Корсеттэй дээл",p:219000,fit:"deel",d:"Монгол дээлний төрхийг корсет эсгүүртэй хослуулсан урт загвар. Нарийн хээтэй торгомсог материал, цайвар эмжээртэй.",
+  col:[["Цэнхэр","#8fb4dc",V(["dl_blue"])],["Ягаан","#f2b8c9",V(["dl_pink"])]]},
+ {id:"of2",c:"deel",n:"Оффис корсеттэй дээл",p:199000,fit:"deel",d:"Хөх судалтай материал, цагаан эмжээртэй оффис дээл. Цээж, бэлхүүсээрээ корсет хийцтэй, ханцуй нь бөмбөлөг хэлбэртэй.",
+  col:[["Хар хөх","#1f2a5a",V(["of_corset"])]]},
+ {id:"of1",c:"deel",n:"Оффис дээл, бүстэй",p:189000,fit:"deel",d:"Бэлхүүсээрээ уядаг бүстэй, хормойндоо цацагтай оффис дээл. Ажил, өдөр тутамд өмсөхөд тохиромжтой.",
+  col:[["Хар хөх","#1f2a5a",V(["of_belt"])]]},
+ {id:"su2",c:"suit",n:"Цацагтай корсет хослол",p:169000,nw:1,fit:"suit",d:"Бэлхүүсээрээ корсет, цацагтай худи болон өргөн өмдтэй хослол. Ардаа үдээстэй. Өдөр тутмын, дулаахан.",
+  col:[["Саарал","#cfcdc8",V(["su_grey","su_grey_3","su_grey_b"],"Урд тал","Хажуугаас","Ар тал")]]},
+ {id:"su1",c:"suit",n:"Корсеттэй хослол",p:159000,fit:"suit",d:"Богино корсет худи, өргөн шулуун өмдтэй хослол. Ардаа үдээсээр галбираа тааруулна.",
+  col:[["Хар хөх","#222b4a",V(["su_navy","su_navy_b"],"Урд тал","Ар тал")]]}
+];
+let OV=ls.get("ym_ov",{});
+const PR=()=>P0.map(p=>Object.assign({},p,OV[p.id]||{}));
+const prod=id=>PR().find(p=>p.id===id);
+const IMG=n=>`img/${n}.jpg`;
+const catN=id=>(CATS.find(c=>c.id===id)||{}).n||"";
+/* ---------- size ---------- */
+let ME=ls.get("ym_me",{});
+// waist cm, weight kg ranges per size
+const CH=[["S","58–64","45–52","152–160"],["M","65–71","52–59","156–166"],["L","72–78","59–67","160–170"],["XL","79–86","67–76","163–174"]];
+function fitCalc(m,fitType){
+ const h=+m.h,w=+m.w,wa=+m.wa;if(!(h>=140&&h<=190&&w>=38&&w<=110))return null;
+ let sc;// continuous score 0..3
+ const byW=(w-45)/7.5, byWa=wa?(wa-58)/7:null, bmi=w/((h/100)**2);
+ sc=byWa!=null?byWa*0.65+byW*0.35:byW+(bmi>24?0.3:bmi<19?-0.2:0);
+ if(fitType==="hurem"||fitType==="suit")sc-=0.25; // oversize cuts
+ if(m.pref==="loose")sc+=0.45;else if(m.pref==="tight")sc-=0.35;
+ const i=Math.max(0,Math.min(3,Math.round(sc)));
+ const conf=Math.max(.35,1-Math.abs(sc-Math.round(sc))*1.6-(wa?0:.15));
+ const alt=sc-Math.round(sc)>0?Math.min(3,i+1):Math.max(0,i-1);
+ let note="";
+ if(fitType==="coat"||fitType==="deel"){note=h<158?"Өндөр 158-аас бага тул урт загвар шагайнд хүрнэ.":h>170?"Өндөр 170-аас дээш тул урт загвар шилбэний дунд хүрнэ.":"Урт загвар шагайнаас дээш, шилбэний доод хэсэгт хүрнэ."}
+ if(fitType==="jacket")note="Корсет хэсэг ардаа үдээстэй тул ±3 см тохируулж болно.";
+ return {s:SZ[i],alt:SZ[alt],conf,note,bmi};
+}
+const mySize=p=>{const r=fitCalc(ME,p.fit);return r?r.s:""};
+const tint=(hex,a=.16)=>{const n=parseInt(hex.slice(1),16),r=n>>16,g=n>>8&255,b=n&255,m=(c,w)=>Math.round(c*a+w*(1-a));return `rgb(${m(r,246)},${m(g,241)},${m(b,232)})`};
+function bodySvg(act,v){v=v||{};const on=k=>act===k?" on":"";
+ return `<svg viewBox="0 0 120 260" fill="none" aria-hidden="true">
+ <g stroke="#8b8376" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="#efe7da">
+ <circle cx="62" cy="26" r="13"/>
+ <path d="M56 38v8c-9 2-16 6-19 12l-7 30c-1 5 0 9 3 10l4-1 6-27 2 24c-4 6-7 13-7 21 3 2 8 3 13 3l-1 70c0 4 2 6 5 6s5-2 5-6l3-62 3 62c0 4 2 6 5 6s5-2 5-6l-1-70c5 0 10-1 13-3 0-8-3-15-7-21l2-24 6 27 4 1c3-1 4-5 3-10l-7-30c-3-6-10-10-19-12v-8"/>
+ </g>
+ <path class="ln${on("h")}" d="M12 12v232M8 12h8M8 244h8"/>
+ <text class="tx${on("h")}" x="6" y="132" transform="rotate(-90 6 132)" text-anchor="middle">${v.h?v.h+" см":"өндөр"}</text>
+ <path class="ln${on("wa")}" d="M38 104c8 4 40 4 48 0" stroke-dasharray="3 3"/>
+ <text class="tx${on("wa")}" x="96" y="108">${v.wa?v.wa+"":"бэлх."}</text>
+ <path class="ln${on("w")}" d="M44 252h36"/>
+ <text class="tx${on("w")}" x="62" y="250" text-anchor="middle" dy="-4">${v.w?v.w+" кг":""}</text>
+ </svg>`}
+function szForm(id){return `<div class="szwrap"><div class="body" id="${id}b">${bodySvg("",ME)}</div><div><div class="fg">
+ <div class="fld ut"><label for="${id}h">Өндөр</label><input id="${id}h" type="number" inputmode="numeric" min="140" max="190" placeholder="163" value="${esc(ME.h||"")}"><em>см</em></div>
+ <div class="fld ut"><label for="${id}w">Жин</label><input id="${id}w" type="number" inputmode="numeric" min="38" max="110" placeholder="55" value="${esc(ME.w||"")}"><em>кг</em></div>
+ <div class="fld ut"><label for="${id}wa">Бэлхүүс</label><input id="${id}wa" type="number" inputmode="numeric" min="50" max="110" placeholder="66" value="${esc(ME.wa||"")}"><em>см</em></div>
+ </div><div class="ol2">Хэрхэн өмсөх дуртай вэ?</div><div class="seg" id="${id}p">${[["tight","Бариу"],["fit","Яг таарсан"],["loose","Сул"]].map(([k,n])=>`<button type="button" data-p="${k}" class="${(ME.pref||"fit")===k?"on":""}">${n}</button>`).join("")}</div></div></div>`}
+function bindSz(id,cb){let act="";const bd=()=>{$("#"+id+"b").innerHTML=bodySvg(act,ME)};
+ const rd=()=>{ME={h:$("#"+id+"h").value,w:$("#"+id+"w").value,wa:$("#"+id+"wa").value,pref:($("#"+id+"p .on")||{}).dataset?.p||"fit"};ls.set("ym_me",ME);bd();hdr();cb()};
+ ["h","w","wa"].forEach(k=>{const i=$("#"+id+k);i.oninput=rd;i.onfocus=()=>{act=k;bd()};i.onblur=()=>{act="";bd()}});
+ $$("#"+id+"p button").forEach(b=>b.onclick=()=>{$$("#"+id+"p button").forEach(x=>x.classList.toggle("on",x===b));rd()})}
+function hdr(){const r=fitCalc(ME,"jacket"),b=$("#mySz");if(r){b.hidden=false;b.textContent=r.s}else b.hidden=true}
+/* ---------- cart ---------- */
+let cart=ls.get("ym_cart",[]);
+const saveCart=()=>{ls.set("ym_cart",cart);$("#cc").textContent=cart.reduce((a,c)=>a+c.q,0)};
+const sub=()=>cart.reduce((a,c)=>{const p=prod(c.id);return a+(p?p.p*c.q:0)},0);
+const fee=ship=>ship==="pick"||sub()>=150000?0:7000;
+function addCart(id,col,s,q=1){const f=cart.find(c=>c.id===id&&c.col===col&&c.s===s);f?f.q+=q:cart.push({id,col,s,q});saveCart();drawCart();const b=$("#bagBtn");b.classList.remove("bump");void b.offsetWidth;b.classList.add("bump");toast("Сагсанд нэмэгдлээ")}
+const cImg=c=>{const p=prod(c.id);const k=p.col.find(x=>x[0]===c.col)||p.col[0];return IMG(k[2][0][0])};
+function drawCart(){
+ const b=$("#drB"),f=$("#drF");
+ if(!cart.length){b.innerHTML='<div class="empty">Сагс хоосон байна</div>';f.innerHTML='<a class="btn o full" href="#/shop" onclick="openCart(false)">Бараа үзэх</a>';return}
+ b.innerHTML=cart.map((c,i)=>{const p=prod(c.id);return `<div class="ci2"><img src="${cImg(c)}" alt=""><div><b>${esc(p.n)}</b><small>${esc(c.col)} · ${esc(c.s)}</small><div class="q"><button data-q="${i}" data-d="-1" aria-label="Хасах">−</button><b>${c.q}</b><button data-q="${i}" data-d="1" aria-label="Нэмэх">+</button></div></div><div style="text-align:right"><b>${T(p.p*c.q)}</b><button class="rm" data-rm="${i}">Хасах</button></div></div>`}).join("");
+ const s=sub(),left=150000-s;
+ f.innerHTML=`<div class="row"><span>${left>0?`Үнэгүй хүргэлт хүртэл ${T(left)}`:"Хүргэлт үнэгүй"}</span></div><div class="prog"><i style="width:${Math.min(100,s/1500)}%"></i></div><div class="row t"><span>Барааны дүн</span><b>${T(s)}</b></div><a class="btn r full" href="#/checkout" id="goCo" style="min-height:52px">Захиалах</a>`;
+ b.querySelectorAll("[data-q]").forEach(x=>x.onclick=()=>{const c=cart[+x.dataset.q];c.q=Math.max(1,Math.min(9,c.q+ +x.dataset.d));saveCart();drawCart()});
+ b.querySelectorAll("[data-rm]").forEach(x=>x.onclick=()=>{cart.splice(+x.dataset.rm,1);saveCart();drawCart()});
+ $("#goCo").onclick=()=>openCart(false);
+}
+function openCart(on){$("#dr").classList.toggle("on",on);$("#ov").classList.toggle("on",on)}
+$("#bagBtn").onclick=()=>{drawCart();openCart(true)};$("#ov").onclick=$("#drX").onclick=()=>openCart(false);
+const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),1800)};
+/* ---------- cards ---------- */
+function card(p){const k=p.col[0],a=k[2][0][0],b=(k[2][1]||p.col[1]?.[2][0]||[])[0],ms=mySize(p);
+ return `<a class="pc" href="#/p/${p.id}" data-pid="${p.id}"><div class="im"><img class="m1" src="${IMG(a)}" alt="${esc(p.n)}" loading="lazy">${b?`<img class="alt" src="${IMG(b)}" alt="" loading="lazy">`:""}${p.sold?'<span class="tag x">Дууссан</span>':p.nw?'<span class="tag n">Шинэ</span>':""}${ms?`<span class="fit">Танд ${ms}</span>`:""}</div><div class="nm">${esc(p.n)}</div><div class="pr">${T(p.p)}</div><div class="sws">${p.col.slice(0,5).map((c,i)=>`<button type="button" class="sw${i?"":" on"}" data-ci="${i}" style="background:${c[1]}" title="${esc(c[0])}" aria-label="${esc(c[0])}"></button>`).join("")}${p.col.length>1?`<small>${p.col.length} өнгө</small>`:""}</div></a>`}
+function bindCards(root){root.querySelectorAll(".pc").forEach(a=>{const p=prod(a.dataset.pid);a.querySelectorAll("[data-ci]").forEach(s=>{const go=e=>{e.preventDefault();e.stopPropagation();const c=p.col[+s.dataset.ci];a.querySelector(".m1").src=IMG(c[2][0][0]);const al=a.querySelector(".alt");if(al)al.src=IMG((c[2][1]||c[2][0])[0]);a.href=`#/p/${p.id}?c=${encodeURIComponent(c[0])}`;a.querySelectorAll("[data-ci]").forEach(x=>x.classList.toggle("on",x===s))};s.onclick=go;s.onmouseenter=go})})}
+/* ---------- views ---------- */
+const ARW='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+function catCard(c){const n=PR().filter(p=>p.c===c.id).length;return `<a class="cat" href="#/shop/${c.id}"><img src="${IMG(c.img)}" alt="${esc(c.n)}" loading="lazy"><span class="lb"><span><b>${c.n}</b><span>${n} загвар · ${c.t}</span></span><i>${ARW}</i></span></a>`}
+let csI=0;
+function cshow(){const p=prod("bm"),C=p.col[csI];const el=$("#cshow");
+ el.innerHTML=`<div class="stage" style="--tint:${tint(C[1],.22)}">${p.col.map((c,i)=>`<img src="${IMG(c[2][0][0])}" alt="${esc(p.n+" — "+c[0])}" style="opacity:${i===csI?1:0}">`).join("")}</div><div class="tx"><span class="kk" style="font-size:13px;font-weight:600;color:var(--red)">Нэг загвар, ${p.col.length} өнгө</span><h2 style="margin-top:8px">Өнгөө сонгоод харьцуулаарай</h2><p>Өнгө бүрийг урд, ар, хажуу талаас нь бодит зургаар харуулна. Хэрэглэгч чатаар асуухгүйгээр өөрөө сонгоно.</p><div class="bigsw">${p.col.map((c,i)=>`<button data-cs="${i}" class="${i===csI?"on":""}"><i style="background:${c[1]}"></i>${esc(c[0])}</button>`).join("")}</div><div class="nm"><b>${esc(p.n)} · ${esc(C[0])}</b><span>${T(p.p)}</span></div><a class="btn" href="#/p/bm?c=${encodeURIComponent(C[0])}" style="margin-top:16px;align-self:flex-start">Энэ өнгөөр үзэх</a></div>`;
+ el.querySelectorAll("[data-cs]").forEach(b=>b.onclick=()=>{csI=+b.dataset.cs;cshow()})}
+function home(){
+ $("#cats").innerHTML=CATS.slice(0,3).map(catCard).join("");$("#cats2").innerHTML=CATS.slice(3).map(catCard).join("");
+ $("#newGrid").innerHTML=PR().filter(p=>p.nw).slice(0,4).map(card).join("");bindCards($("#newGrid"));
+ $("#mnGrid").innerHTML=PR().filter(p=>p.c==="hurem"||p.c==="deel").slice(0,4).map(card).join("");bindCards($("#mnGrid"));
+ $("#heroPr").textContent=T(prod("em").p);cshow();
+ $("#bodyDemo").innerHTML=bodySvg("wa",{h:163,w:55,wa:66});
+}
+let sSort="new",sMine=0;
+function shop(cat){
+ let L=PR().filter(p=>!cat||p.c===cat);
+ if(sSort==="lo")L.sort((a,b)=>a.p-b.p);else if(sSort==="hi")L.sort((a,b)=>b.p-a.p);else L.sort((a,b)=>(b.nw||0)-(a.nw||0));
+ $("#shopT").textContent=cat?catN(cat):"Бүх бараа";$("#shopN").textContent=`${L.length} загвар · ${L.reduce((a,p)=>a+p.col.length,0)} өнгө`+(fitCalc(ME,"jacket")?` · Таны размер тэмдэглэгдсэн`:" · Размераа оруулбал бараа бүр дээр тэмдэглэнэ");
+ $("#shopbar").innerHTML=`<a class="chip${!cat?" on":""}" href="#/shop">Бүгд</a>${CATS.map(c=>`<a class="chip${cat===c.id?" on":""}" href="#/shop/${c.id}">${c.n}</a>`).join("")}<a class="chip sz" href="#/size">${fitCalc(ME,"jacket")?"Миний размер: "+fitCalc(ME,"jacket").s:"Размераа олох"}</a><select id="sort" aria-label="Эрэмбэлэх"><option value="new">Шинэ нь эхэндээ</option><option value="lo">Үнэ: багаас</option><option value="hi">Үнэ: ихээс</option></select>`;
+ $("#sort").value=sSort;$("#sort").onchange=e=>{sSort=e.target.value;shop(cat)};
+ $("#shopGrid").innerHTML=L.map(card).join("");bindCards($("#shopGrid"));
+}
+function product(id,q){
+ const p=prod(id);if(!p){location.hash="#/shop";return}
+ let ci=Math.max(0,p.col.findIndex(c=>c[0]===q.get("c"))),vi=0,s=mySize(p)||"",qt=1,open=false;
+ const draw=()=>{
+  const C=p.col[ci],views=C[2],ms=mySize(p),r=fitCalc(ME,p.fit);
+  $("#pd").innerHTML=`<div class="gal"><div class="ths">${views.map((v,i)=>`<button class="th${i===vi?" on":""}" data-gv="${i}"><img src="${IMG(v[0])}" alt="${esc(v[1])}"><small>${esc(v[1])}</small></button>`).join("")}</div><div class="main" id="mainI" style="--tint:${tint(C[1],.2)}"><img src="${IMG(views[vi][0])}" alt="${esc(p.n+" — "+C[0]+", "+views[vi][1])}"><span class="vl">${esc(C[0])} · ${esc(views[vi][1])}</span><span class="zh">Дарж томруулах</span></div></div>
+  <div class="pi"><a class="cr" href="#/shop/${p.c}">${catN(p.c)}</a><h1>${esc(p.n)}</h1><div class="pr">${T(p.p)}</div><p class="ds">${esc(p.d)}</p>
+  <div class="sect"><div class="ol">Өнгө <span><em>${esc(C[0])}</em> · ${p.col.length} сонголт</span></div><div class="cs">${p.col.map((c,i)=>`<button class="cb${i===ci?" on":""}" data-c="${i}"><span class="ct"><img src="${IMG(c[2][0][0])}" alt=""><i style="background:${c[1]}"></i></span>${esc(c[0])}</button>`).join("")}</div></div>
+  <div class="sect"><div class="ol">Размер <span>${s?`<em>${s}</em> сонгосон`:"Сонгоно уу"}</span></div><div class="ss">${SZ.map(z=>`<button class="sb${z===s?" on":""}" data-s="${z}">${z}${z===ms?'<span class="rec">Танд</span>':""}</button>`).join("")}</div>
+  <button class="szcta${r?" set":""}" id="szT"><span class="ic2">${I.ruler.replace('class="ic"','')}</span><span>${r?`<b>Танд ${r.s} таарна · ${Math.round(r.conf*100)}%</b><span>${esc(ME.h)} см, ${esc(ME.w)} кг${ME.wa?", бэлхүүс "+esc(ME.wa):""} · Өөрчлөх</span>`:`<b>Размераа мэдэхгүй байна уу?</b><span>Өндөр, жин, бэлхүүсээ оруулаад 10 секундэд олоорой</span>`}</span></button>
+  <div class="szbox" id="szIn" style="margin-top:12px;${open?"":"display:none"}">${szForm("q")}<div class="szr" id="qr"></div></div></div>
+  <div class="buy"><div class="qty"><button data-qq="-1" aria-label="Хасах">−</button><b>${qt}</b><button data-qq="1" aria-label="Нэмэх">+</button></div><button class="btn o" id="addB" ${p.sold?"disabled":""}>Сагслах</button><button class="btn r" id="buyB" ${p.sold?"disabled":""}>${p.sold?"Дууссан":"Шууд захиалах"}</button></div>
+  <div class="perks"><div>${I.truck}<span><b>Хүргэлт 24–48 цаг</b> · 150,000₮-өөс дээш үнэгүй</span></div><div>${I.store}<span><b>Дэлгүүрт өмсөж үзэх</b> · Grand Hill Center, 2 давхар, 202 тоот</span></div><div>${I.swap}<span><b>Размер солих</b> · 3 хоногийн дотор, шошготой бол</span></div></div></div>`;
+  $$("#pd [data-gv]").forEach(b=>b.onclick=()=>{vi=+b.dataset.gv;draw()});
+  $$("#pd [data-c]").forEach(b=>b.onclick=()=>{ci=+b.dataset.c;vi=0;history.replaceState(null,"",`#/p/${p.id}?c=${encodeURIComponent(p.col[ci][0])}`);draw()});
+  $$("#pd [data-s]").forEach(b=>b.onclick=()=>{s=b.dataset.s;draw()});
+  $$("#pd [data-qq]").forEach(b=>b.onclick=()=>{qt=Math.max(1,Math.min(9,qt+ +b.dataset.qq));draw()});
+  const m=$("#mainI");m.onclick=()=>m.classList.toggle("z");m.onmousemove=e=>{if(!m.classList.contains("z"))return;const rr=m.getBoundingClientRect();m.querySelector("img").style.transformOrigin=`${(e.clientX-rr.left)/rr.width*100}% ${(e.clientY-rr.top)/rr.height*100}%`};
+  $("#szT").onclick=()=>{open=!open;draw()};
+  if(open){const upd=()=>{const r=fitCalc(ME,p.fit),o=$("#qr");if(!r){o.classList.remove("on");return}o.classList.add("on");o.innerHTML=`<div class="szbig"><b>${r.s}</b><div><strong>Танд ${r.s} размер таарна</strong>${Math.round(r.conf*100)}% таарна${r.alt!==r.s?` · ${r.alt} бас боломжтой`:""}<br>${esc(r.note)}</div></div><button class="btn" type="button" id="useS" style="margin-top:14px;min-height:44px">${r.s} размер сонгох</button>`;$("#useS").onclick=()=>{s=r.s;open=false;draw();toast(r.s+" размер сонгогдлоо")}};bindSz("q",upd);upd()}
+  const go=buy=>{if(!s){toast("Размераа сонгоно уу");$(".ss").scrollIntoView({block:"center",behavior:"smooth"});return}addCart(p.id,C[0],s,qt);if(buy)location.hash="#/checkout";else{drawCart();openCart(true)}};
+  $("#addB").onclick=()=>go(false);$("#buyB").onclick=()=>go(true);
+ };
+ draw();
+ $("#relGrid").innerHTML=PR().filter(x=>x.id!==p.id).sort((a,b)=>(b.c===p.c)-(a.c===p.c)).slice(0,4).map(card).join("");bindCards($("#relGrid"));
+}
+function sizePage(){
+ $("#szPage").innerHTML=szForm("g")+`<div class="szr" id="gr"></div><table class="szt"><thead><tr><th>Размер</th><th>Бэлхүүс, см</th><th>Жин, кг</th><th>Өндөр, см</th></tr></thead><tbody>${CH.map(r=>`<tr data-z="${r[0]}"><td>${r.join("</td><td>")}</td></tr>`).join("")}</tbody></table>`;
+ const upd=()=>{const o=$("#gr");const R={};["coat","jacket","hurem","deel","suit"].forEach(f=>R[f]=fitCalc(ME,f));if(!R.jacket){o.classList.remove("on");$$(".szt tr").forEach(t=>t.classList.remove("hit"));return}
+  o.classList.add("on");const main=R.jacket;
+  o.innerHTML=`<div class="szbig"><b>${main.s}</b><div><strong>Таны үндсэн размер</strong>${ME.wa?"Бэлхүүсээр тооцсон тул илүү нарийвчлалтай":"Бэлхүүсээ оруулбал корсеттэй загварт илүү нарийн таарна"}</div></div><div class="szbars">${[["Урт куртка","coat"],["Богино куртка","jacket"],["Монгол хүрэм","hurem"],["Дээл","deel"],["Хослол","suit"]].map(([n,k])=>`<div class="bar"><span>${n}</span><i style="--w:${Math.round(R[k].conf*100)}%"></i><b>${R[k].s}</b></div>`).join("")}</div><a class="btn" href="#/shop" style="margin-top:16px">Танд таарах бараа үзэх</a>`;
+  $$(".szt tr").forEach(t=>t.classList.toggle("hit",t.dataset.z===main.s))};
+ bindSz("g",upd);upd()
+}
+/* ---------- checkout ---------- */
+const ship=()=>($("input[name=ship]:checked")||{}).value||"del";
+function coSum(){
+ $("#coItems").innerHTML=cart.length?cart.map(c=>{const p=prod(c.id);return `<div class="ci2"><img src="${cImg(c)}" alt=""><div><b>${esc(p.n)}</b><small>${esc(c.col)} · ${esc(c.s)} · ${c.q} ш</small></div><b>${T(p.p*c.q)}</b></div>`}).join(""):'<div class="empty">Сагс хоосон</div>';
+ const s=sub(),f=fee(ship());$("#coTot").innerHTML=`<div class="row"><span>Барааны дүн</span><b>${T(s)}</b></div><div class="row"><span>Хүргэлт</span><b>${f?T(f):"Үнэгүй"}</b></div><div class="row t"><span>Нийт</span><b>${T(s+f)}</b></div>`;
+ $("#placeBtn").disabled=!cart.length;
+}
+$$("input[name=ship]").forEach(r=>r.onchange=()=>{$("#delBox").hidden=ship()==="pick";coSum()});
+$("#cPhone").oninput=e=>e.target.value=e.target.value.replace(/\D/g,"").slice(0,8);
+let orders=ls.get("ym_orders",null);
+if(!orders){const t=Date.now();orders=[
+ {no:"YM-1041",t:t-36e5*3,name:"Анужин",phone:"99018822",ship:"del",dist:"Хан-Уул",addr:"15-р хороо, Ривер гарден 12-р байр",pay:"qpay",items:[{id:"bm",col:"Улаан",s:"S",q:1,pr:229000}],fee:0,s:1,demo:1},
+ {no:"YM-1038",t:t-36e5*26,name:"Мөнхзул",phone:"88114455",ship:"pick",pay:"cod",items:[{id:"hu",col:"Хар хөх",s:"M",q:1,pr:249000}],fee:0,s:2,demo:1},
+ {no:"YM-1033",t:t-36e5*50,name:"Номин",phone:"95553311",ship:"del",dist:"Сүхбаатар",addr:"1-р хороо, Гэгээн хотхон 4-р байр",pay:"bank",items:[{id:"of2",col:"Хар хөх",s:"S",q:1,pr:199000}],fee:0,s:3,demo:1}];ls.set("ym_orders",orders)}
+$("#placeBtn").onclick=()=>{
+ const pk=ship()==="pick",v=i=>$(i).value.trim();
+ const chk=[["#f-name",v("#cName").length>=2],["#f-phone",/^[5-9]\d{7}$/.test(v("#cPhone"))],["#f-dist",pk||!!v("#cDist")],["#f-addr",pk||v("#cAddr").length>=6]];
+ let bad=null;chk.forEach(([f,ok])=>{$(f).classList.toggle("err",!ok);if(!ok&&!bad)bad=f});
+ if(bad){$(bad).querySelector("input,select,textarea").focus();toast("Мэдээллээ шалгана уу");return}
+ orders=ls.get("ym_orders",orders);
+ const no="YM-"+(1042+orders.filter(o=>!o.demo).length);
+ const o={no,t:Date.now(),name:v("#cName"),phone:v("#cPhone"),ship:pk?"pick":"del",dist:v("#cDist"),addr:v("#cAddr"),note:v("#cNote"),pay:$("input[name=pay]:checked").value,items:cart.map(c=>({...c,pr:prod(c.id).p})),fee:fee(ship()),s:0,isNew:1};
+ orders.unshift(o);ls.set("ym_orders",orders);ls.set("ym_ping",{no,t:Date.now()});
+ cart=[];saveCart();["#cName","#cPhone","#cAddr","#cNote"].forEach(i=>$(i).value="");
+ location.hash="#/done/"+no;
+};
+const ST=["Шинэ","Баталгаажсан","Хүргэлтэнд гарсан","Хүргэгдсэн","Цуцалсан"];
+const oTot=o=>o.items.reduce((a,c)=>a+c.pr*c.q,0)+(o.fee||0);
+function done(no){
+ orders=ls.get("ym_orders",orders);const o=orders.find(x=>x.no===no);if(!o){location.hash="#/";return}
+ $("#doneBox").innerHTML=`<div class="ok">${I.check}</div><h1>Захиалга хүлээн авлаа</h1><p>Баярлалаа, ${esc(o.name)}. Манай ажилтан <b>${esc(o.phone)}</b> дугаарт удахгүй залгаж баталгаажуулна.</p><div class="box"><div class="row"><span>Захиалгын дугаар</span><b>${o.no}</b></div><div class="row" style="margin-top:8px"><span>${o.ship==="pick"?"Авах газар":"Хүргэх хаяг"}</span><span style="text-align:right">${o.ship==="pick"?"Grand Hill Center, 202 тоот":esc(o.dist+", "+o.addr)}</span></div><div class="row t" style="margin-top:12px"><span>Нийт</span><b>${T(oTot(o))}</b></div><div class="track">${ST.slice(0,4).map((s,i)=>`<div class="${i<=o.s&&o.s<4?"on":""}">${s}</div>`).join("")}</div></div><a class="btn o" href="#/shop">Дэлгүүр рүү буцах</a>`;
+}
+/* ---------- admin ---------- */
+const PASS="yumonz2026";let aTab="new";
+const fmt=t=>{const d=new Date(t),m=Math.round((Date.now()-t)/6e4);return m<1?"сая":m<60?m+" минутын өмнө":m<1440?Math.floor(m/60)+" цагийн өмнө":`${d.getMonth()+1}/${d.getDate()}`};
+function admin(){
+ document.body.classList.add("admin");
+ const el=$("#adm");
+ if(sessionStorage.getItem("ym_adm")!=="1"){el.innerHTML=`<form class="box login" id="lg"><div class="logo" style="text-align:center;margin-bottom:8px">YUMONZ</div><p class="note" style="text-align:center;margin-bottom:20px">Дэлгүүрийн удирдлага</p><div class="fld"><label for="pw">Нууц үг</label><input id="pw" type="password" autocomplete="current-password"></div><button class="btn full" style="margin-top:14px">Нэвтрэх</button><p class="note" style="margin-top:12px;text-align:center">Демо нууц үг: ${PASS}</p><a class="note" href="#/" style="display:block;text-align:center;margin-top:16px;text-decoration:underline">Дэлгүүр рүү буцах</a></form>`;$("#anav").innerHTML="";
+  $("#lg").onsubmit=e=>{e.preventDefault();if($("#pw").value===PASS){sessionStorage.setItem("ym_adm","1");if(window.Notification&&Notification.permission==="default")try{Notification.requestPermission()}catch(x){}admin()}else toast("Нууц үг буруу")};return}
+ orders=ls.get("ym_orders",orders);
+ const cnt=k=>orders.filter(o=>k==="new"?o.s===0:k==="act"?o.s===1||o.s===2:o.s>=3).length;
+ const today=orders.filter(o=>Date.now()-o.t<864e5&&o.s<4);
+ let h=`<div class="ahd"><div><div class="logo">YUMONZ</div><small>Захиалга удирдах</small></div><a class="ib" href="#/" aria-label="Дэлгүүр">${I.home.replace('width="22" height="22"','width="18" height="18"')}</a></div>`;
+ if(aTab==="prod"){
+  h+=`<div class="ol" style="margin-top:0">Бараа, үнэ <span>${P0.length} загвар</span></div>`+PR().map(p=>`<div class="ap"><img src="${IMG(p.col[0][2][0][0])}" alt=""><div><b style="font-size:14px">${esc(p.n)}</b><div class="r"><input type="number" step="1000" value="${p.p}" data-pp="${p.id}" aria-label="Үнэ"><label><input type="checkbox" data-so="${p.id}"${p.sold?" checked":""}> Дууссан</label><label><input type="checkbox" data-nw="${p.id}"${p.nw?" checked":""}> Шинэ</label></div></div></div>`).join("");
+ }else{
+  h+=`<div class="astats"><div><span>Өнөөдөр</span><b>${today.length}</b></div><div><span>Шинэ</span><b>${cnt("new")}</b></div><div><span>Орлого</span><b style="font-size:16px">${T(today.reduce((a,o)=>a+oTot(o),0))}</b></div></div>`;
+  h+=`<div class="atabs">${[["new","Шинэ"],["act","Явцад"],["done","Дууссан"]].map(([k,n])=>`<button class="chip${aTab===k?" on":""}" data-t="${k}">${n}${k==="new"&&cnt("new")?`<i>${cnt("new")}</i>`:""}</button>`).join("")}</div>`;
+  const L=orders.filter(o=>aTab==="new"?o.s===0:aTab==="act"?o.s===1||o.s===2:o.s>=3);
+  h+=L.length?L.map(o=>{const i=orders.indexOf(o);const nx=o.s===0?["Баталгаажуулах",1]:o.s===1?["Хүргэлтэнд гаргах",2]:o.s===2?["Хүргэгдсэн",3]:null;
+   return `<div class="oc${o.isNew?" new":""}" id="o-${o.no}"><div class="t1"><b>${o.no}</b><span class="st s${o.s}">${ST[o.s]}</span></div><div class="m">${fmt(o.t)} · ${o.ship==="pick"?"Дэлгүүрээс авна":"Хүргэлт"} · ${({bank:"Дансаар",qpay:"QPay",cod:"Хүлээн авахдаа"})[o.pay]}</div>
+   <div class="oits">${o.items.map(c=>{const p=prod(c.id);const k=p?p.col.find(x=>x[0]===c.col)||p.col[0]:null;return `<div class="oit">${k?`<img src="${IMG(k[2][0][0])}" alt="">`:"<span></span>"}<div><b>${esc(p?p.n:c.id)}</b>${esc(c.col)} · ${esc(c.s)} · ${c.q} ш</div><b>${T(c.pr*c.q)}</b></div>`}).join("")}</div>
+   <div class="who"><span>${esc(o.name)} · <a href="tel:${esc(o.phone)}">${I.phone} ${esc(o.phone)}</a></span>${o.ship==="del"?`<span class="note" style="font-size:13px">${esc(o.dist)}, ${esc(o.addr)}</span>`:""}${o.note?`<span class="note" style="font-size:13px">${esc(o.note)}</span>`:""}</div>
+   <div class="tot"><span>Нийт${o.fee?" (хүргэлт "+T(o.fee)+")":""}</span><span>${T(oTot(o))}</span></div>
+   ${nx?`<div class="oacts">${o.s===0?`<button class="btn x" data-x="${i}">Цуцлах</button>`:""}<button class="btn${o.s===1?" k":""}" data-n="${i}" data-to="${nx[1]}">${nx[0]}</button></div>`:""}</div>`}).join(""):`<div class="empty">${aTab==="new"?"Шинэ захиалга алга. Захиалга ирэхэд энд мэдэгдэл гарна.":"Захиалга алга"}</div>`;
+ }
+ el.innerHTML=h;
+ $("#anav").innerHTML=[["new",I.list,"Захиалга"],["prod",I.box,"Бараа"]].map(([k,ic,n])=>`<button class="${(k==="prod")===(aTab==="prod")?"on":""}" data-an="${k}">${ic}${n}</button>`).join("");
+ $$("#anav [data-an]").forEach(b=>b.onclick=()=>{aTab=b.dataset.an;admin();scrollTo(0,0)});
+ $$("#adm [data-t]").forEach(b=>b.onclick=()=>{aTab=b.dataset.t;admin()});
+ $$("#adm [data-n]").forEach(b=>b.onclick=()=>{const o=orders[+b.dataset.n];o.s=+b.dataset.to;delete o.isNew;ls.set("ym_orders",orders);toast(o.no+": "+ST[o.s]);aTab=o.s<3?"act":"done";admin();const c=$("#o-"+o.no);if(c)c.scrollIntoView({block:"center"})});
+ $$("#adm [data-x]").forEach(b=>b.onclick=()=>{const o=orders[+b.dataset.x];o.s=4;delete o.isNew;ls.set("ym_orders",orders);toast(o.no+" цуцлагдлаа");admin()});
+ const setOv=(id,k,v)=>{OV[id]=Object.assign(OV[id]||{},{[k]:v});ls.set("ym_ov",OV)};
+ $$("#adm [data-pp]").forEach(i=>i.onchange=()=>{setOv(i.dataset.pp,"p",Math.max(0,Math.round(+i.value||0)));toast("Үнэ хадгалагдлаа")});
+ $$("#adm [data-so]").forEach(i=>i.onchange=()=>setOv(i.dataset.so,"sold",i.checked?1:0));
+ $$("#adm [data-nw]").forEach(i=>i.onchange=()=>setOv(i.dataset.nw,"nw",i.checked?1:0));
+}
+/* new-order notification (works across tabs / devices sharing storage) */
+function notify(no){
+ orders=ls.get("ym_orders",orders);const o=orders.find(x=>x.no===no);if(!o)return;
+ const p=prod(o.items[0].id);
+ $("#pushH").textContent="Шинэ захиалга "+o.no;$("#pushB").textContent=`${o.name} · ${p?p.n:""}${o.items.length>1?" +"+(o.items.length-1):""} · ${T(oTot(o))}`;
+ const pu=$("#push");pu.classList.add("on");clearTimeout(notify.h);notify.h=setTimeout(()=>pu.classList.remove("on"),5200);
+ pu.onclick=()=>{pu.classList.remove("on");aTab="new";location.hash="#/admin";admin();setTimeout(()=>{const c=$("#o-"+o.no);if(c)c.scrollIntoView({block:"center",behavior:"smooth"})},60)};
+ try{if(window.Notification&&Notification.permission==="granted")new Notification("YUMONZ · Шинэ захиалга "+o.no,{body:$("#pushB").textContent})}catch(e){}
+ try{const a=new (window.AudioContext||window.webkitAudioContext)(),g=a.createGain();g.connect(a.destination);[880,1320].forEach((f,i)=>{const os=a.createOscillator();os.frequency.value=f;os.connect(g);g.gain.setValueAtTime(.08,a.currentTime);os.start(a.currentTime+i*.12);os.stop(a.currentTime+i*.12+.1)})}catch(e){}
+ if(location.hash.startsWith("#/admin"))admin();
+}
+window.addEventListener("storage",e=>{if(e.key==="ym_ping"&&sessionStorage.getItem("ym_adm")==="1"){try{notify(JSON.parse(e.newValue).no)}catch(x){}}});
+/* ---------- router ---------- */
+function nav(){const h=location.hash;const items=[["#/shop","Бүх бараа"],...CATS.map(c=>["#/shop/"+c.id,c.n]),["#/size","Размер"]];
+ $("#nav").innerHTML=items.map(([u,n])=>`<a href="${u}" class="${h===u?"on":""}">${n}</a>`).join("");
+ $("#mnav").innerHTML=items.map(([u,n])=>`<a href="${u}">${n}</a>`).join("");
+ $("#fCats").innerHTML=CATS.map(c=>`<a href="#/shop/${c.id}">${c.n}</a>`).join("")}
+function route(){
+ const [path,qs]=(location.hash||"#/").slice(1).split("?");const seg=path.split("/").filter(Boolean);const q=new URLSearchParams(qs||"");
+ let v="home";document.body.classList.remove("admin");
+ if(seg[0]==="shop"){v="shop";shop(seg[1]||"")}else if(seg[0]==="p"){v="product";product(seg[1],q)}else if(seg[0]==="size"){v="size";sizePage()}
+ else if(seg[0]==="checkout"){v="checkout";coSum();$("#delBox").hidden=ship()==="pick"}else if(seg[0]==="done"){v="done";done(seg[1])}else if(seg[0]==="admin"){v="admin";admin()}else home();
+ $$("main>[data-v]").forEach(e=>e.classList.toggle("on",e.dataset.v===v));
+ nav();$("#mnav").classList.remove("on");if(!route.keep)scrollTo(0,0);route.keep=0;
+}
+$("#mBtn").onclick=()=>$("#mnav").classList.toggle("on");
+window.addEventListener("hashchange",route);saveCart();hdr();route();
+</script>
+</body>
+</html>
